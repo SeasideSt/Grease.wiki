@@ -2,6 +2,7 @@ Grease 1.3 is the basis for Seaside 3.3
 
 ## Features 
 
+- Pharo 6 support
 - Introduce a new `GRDynamicVariable` which allows for platform specific implementations. On common dialects the implementation should no longer use exceptions/notifications. This can potentially result in a better debugging experience and better lookup performance.
 - Add a `#thisContext` method to GRPlatform for accessing the current execution context even on dialects that do not have a `thisContext` variable like GemStone/S or VASt.
 
