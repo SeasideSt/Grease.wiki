@@ -1,2 +1,2 @@
 - See https://github.com/SeasideSt/Grease/milestone/4?closed=1
-- `GsContext` class moved from `Seaside-Gemstone-Core` to `Grease-Gemstone-Core` (context: #40)
+- `GsContext` class moved from `Seaside-Gemstone-Core` to `Grease-Gemstone-Core` (context: [issue #40](https://github.com/SeasideSt/Grease/issues/40))
